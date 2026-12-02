@@ -169,7 +169,7 @@ Then style each section, **stop for QA** after each:
 ## Later (parked)
 
 - [ ] Buying / contact info (revisit early next year based on sales and traffic)
-- [ ] Social links in footer
+- [x] Social links in footer (Instagram + email icon buttons)
 - [ ] Past-season messaging for next year's markets
 
 ## Notes for Claude Code
