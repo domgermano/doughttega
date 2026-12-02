@@ -16,11 +16,11 @@ export const steps: Step[] = [
   },
   {
     number: 3,
-    text: "Line x2 large baking trays with greaseproof paper or silicone baking sheets",
+    text: "Line x2 large baking trays with baking paper or silicone baking sheets",
   },
   {
     number: 4,
-    text: "Roll dough between x2 sheets of greaseproof paper to 5mm thick",
+    text: "Roll dough between x2 sheets of baking paper to 5mm thick",
   },
   {
     number: 5,
