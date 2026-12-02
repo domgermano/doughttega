@@ -19,12 +19,6 @@ export const markets: Market[] = [
     end: "2026-12-02",
   },
   {
-    name: "Good Food and Wine Christmas Market",
-    dates: "Melbourne Exhibition Centre, 4 – 6 Dec",
-    start: "2026-12-04",
-    end: "2026-12-06",
-  },
-  {
     name: "Christmas Night Market",
     dates: "Queen Victoria Night Market, 9 Dec",
     start: "2026-12-09",
