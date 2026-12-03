@@ -19,6 +19,12 @@ export const markets: Market[] = [
     end: "2026-12-02",
   },
   {
+    name: "Geelong City Market",
+    dates: "Little Malop St Central, 5 Dec",
+    start: "2026-12-05",
+    end: "2026-12-05",
+  },
+  {
     name: "Christmas Night Market",
     dates: "Queen Victoria Night Market, 9 Dec",
     start: "2026-12-09",
